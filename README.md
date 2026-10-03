@@ -1,7 +1,6 @@
 # **Hello, I'm Mohammed**
 
 <a href="https://sanclogic.com" target="_blank"><img src="https://img.shields.io/badge/-sanclogic.com-ef4444?&style=for-the-badge&logo=safari&logoColor=white" /></a>
-<a href="https://github.com/SancLogic/SancLogic/blob/main/Mohammed_A_Resume.pdf" target="_blank"><img src="https://img.shields.io/badge/-Resume-333333?&style=for-the-badge&logo=readme&logoColor=white" /></a>
 <a href="https://www.linkedin.com/in/MohammedSancLogic" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="https://www.youtube.com/@SancLogic" target="_blank"><img src="https://img.shields.io/badge/-YouTube-FF0000?&style=for-the-badge&logo=youtube&logoColor=white" /></a>
 
