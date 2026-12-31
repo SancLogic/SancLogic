@@ -1,85 +1,66 @@
-# **Hello, I'm Mohammed**
+![SancLogic — FIELDWORK. Offense. Defense. Logic.](art/fieldwork.png)
 
-<a href="https://sanclogic.com" target="_blank"><img src="https://img.shields.io/badge/-sanclogic.com-ef4444?&style=for-the-badge&logo=safari&logoColor=white" /></a>
-<a href="https://www.linkedin.com/in/MohammedSancLogic" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://www.youtube.com/@SancLogic" target="_blank"><img src="https://img.shields.io/badge/-YouTube-FF0000?&style=for-the-badge&logo=youtube&logoColor=white" /></a>
+# Hello, I'm Mohammed
 
-## **About Me**
+<a href="https://sanclogic.com/"><img src="art/sanclogic-com.png" height="27" alt="SancLogic.com"></a> <a href="https://www.linkedin.com/in/sanclogic/"><img src="art/linkedin.png" height="27" alt="LinkedIn"></a> <a href="https://www.youtube.com/@SancLogic"><img src="art/youtube.png" height="27" alt="YouTube"></a>
 
-I break things in the lab and investigate real incidents when they happen. Investigations, threat hunting, and understanding attacks from both sides.
+## `01` About Me
 
----
+I investigate incidents and design threat hunts. My favourite part of building a lab is switching sides. I know what I did. How much of it can I prove from the logs?
 
-## **Currently**
+In one training range, I identified compromised Linux VMs and asked the range owner to take them offline. I wrote five Sentinel detections and kept refining them as we investigated outbound traffic.
 
-| **Role** | **Organization** |
-|----------|------------------|
-| SOC Analyst Intern (Tier 2) \| Adversary Simulation | MYDFIR |
-| SOC Intern / CTF Engineer (Contract) | LOG(N) Pacific Cyber Range |
+## `02` Currently
 
----
+| Organisation | My work |
+| --- | --- |
+| LOG(N) Pacific Cyber Range | I design threat hunts, test the evidence and write debriefs. I also designed the in-house hunt platform and tested it with the engineer who built it. |
+| Hack Smarter | I work with the QA team to test each lab’s intended path and flag issues that could block progress or give away the solution. I also designed two labs. |
 
-## **Projects**
+I’m rebuilding **SancLogic** as **FIELDWORK**. More investigations, lab notes and walkthroughs are on the way.
 
-| **Project** | **Description** |
-|-------------|-----------------|
-| [The Azuki Breach Saga](https://sanclogic.com/azukiransom) | 4-part CTF series, 91 flags, 8-day ransomware intrusion, full kill chain investigation in MDE |
-| [30-Day SOC Challenge](https://sanclogic.com/elk-siem-lab) | ELK Stack, 100K+ attacks captured, Mythic C2 simulation, custom detections |
-| [SOC & Honeynet in Azure](https://sanclogic.com/azure-soc-honeynet) | Live SOC environment in Azure, real attack traffic, threat detection, compliance mapping |
-| [SOC Cyber Range Investigations](https://github.com/SancLogic/SOC-Cyber-Range-Investigations) | Real-world threat activity investigated through hands-on detection and response inside a student cyber range |
-| [KDC Simulated Attack](https://sanclogic.com/kdc-attack) | Purple team exercise, 11-hour intrusion, 4 telemetry sources, 31 MITRE techniques, 5 detection rules |
-| [VHR-001 STORM-2603 Healthcare Ransomware Simulation](https://sanclogic.com/vhr-attack) | Full kill chain simulation modelling Storm-2603 healthcare targeting | Velociraptor C2 · Kerberoasting · LSASS dump · Cloudflare tunnel · Warlock ransomware
-| [Kerning City Dental](https://sanclogic.github.io/engagements/kcd/report/KCDEngagementReport.html) | External black box pentest, 11 findings, full kill chain from recon to C2 in 61 minutes |
----
+## `03` Projects
 
-## **Case Files**
+| Project | What you’ll find |
+| --- | --- |
+| [Cyber Range investigations](https://github.com/SancLogic/SOC-Cyber-Range-Investigations) | Three incident reports, including a password spray where I found no evidence of a successful login. |
+| [Azure SOC and honeynet](https://sanclogic.com/azure-soc-honeynet) | Sentinel and Defender for Cloud activity before and after hardening. [View repository](https://github.com/SancLogic/Soc-Honeynet-Azure) |
+| [The Azuki Breach Saga](https://sanclogic.com/azukiransom) | A four-part ransomware exercise investigated in Microsoft Defender. |
+| [30-Day SOC Challenge](https://sanclogic.com/elk-siem-lab) | An Elastic Stack lab with custom detections and simulated activity. |
+| [KDC simulation](https://sanclogic.com/kdc-attack) | A purple team exercise with four telemetry sources. The investigation is linked below. |
+| [VHR-001](https://sanclogic.com/vhr-attack) | A healthcare ransomware simulation based on reported Storm-2603 activity. |
 
-Real incident investigations, not labs.
+## `04` Case Files
 
-| **Investigation** | **Summary** |
-|-------------------|-------------|
-| [DCSync Domain Compromise](https://sanclogic.com/dcsync-compromise) | mimikatz, lsass.exe, RemCom lateral movement, full domain takeover |
-| [AnyDesk Persistence](https://sanclogic.com/anydesk-persistence) | 19-day persistence on Domain Controller, scheduled task abuse |
-| [XorDDoS Botnet](https://sanclogic.com/xorddos-botnet) | 6 Linux VMs compromised, 120K targeted IPs, Microsoft abuse notification, 5 Sentinel rules deployed |
-| [Entra ID Credential Attack](https://sanclogic.com/entra-credential-attack) | Tor exit node signins, MFA bypass attempts, geo anomalies |
-| [WordPress PHP Backdoor](https://sanclogic.com/wordpress-backdoor) | TERMOREK-IT shell upload, web server compromise |
-| [Phishing Campaign Analysis](https://sanclogic.com/duolingo-phishing) | Discord CDN payload delivery, typosquat domain |
-| [Linux Cryptominer Forensics](https://sanclogic.com/xorddos-linux-forensics) | Memory analysis, IRC C2, mining pool connections |
-| [KDC Investigation Report](https://sanclogic.com/kcd-report) | Purple team investigation, 11-hour intrusion, Sliver C2, credential dumping, exfil via Discord |
-| [MTS-PC-1 Stealc/Clipper Compromise](https://sanclogic.com/mts-pc-1-stealcclipper-compromise) | Memory forensics, 202 process injections, clipboard hijacker, TRON wallet theft |
-| [MTS-Web Server Compromise](https://sanclogic.com/webserver-compromise) | Linux memory forensics, rootkit deployment, XMRig cryptominer, deleted binaries in memory |
-| [WeTransfer Phishing Analysis](https://sanclogic.com/wetransfer) | Email analysis, WeTransfer impersonation, Turkish phishing kit, Document.zip payload |
-| [SWEEP Influencer Campaign](https://sanclogic.com/sweep) | Two-stage phishing, YouTube creator targeting, credential harvesting, infrastructure OSINT |
+These write-ups include genuine intrusions in training infrastructure and simulated cases.
 
----
+| Investigation | Question I investigated |
+| --- | --- |
+| [DCSync investigation](https://sanclogic.com/dcsync-compromise) | What did Defender block, and what happened before it intervened? |
+| [AnyDesk persistence](https://sanclogic.com/anydesk-persistence) | How did remote access persist on the domain controller? |
+| [Linux botnet activity](https://sanclogic.com/xorddos-botnet) | Which VMs showed signs of compromise, and where were they connecting? |
+| [Entra ID sign-ins](https://sanclogic.com/entra-credential-attack) | What did the authentication records show about the MFA attempts? |
+| [WordPress backdoor](https://sanclogic.com/wordpress-backdoor) | How did the suspicious PHP file reach the server? |
+| [Phishing campaign](https://sanclogic.com/duolingo-phishing) | What linked the lookalike domain to the downloaded file? |
+| [Linux cryptominer](https://sanclogic.com/xorddos-linux-forensics) | What could memory and network evidence tell us about the miner? |
+| [KDC report · simulation](https://sanclogic.com/kcd-report) | Which events could I corroborate across endpoint and network logs? |
+| [MTS-PC-1](https://sanclogic.com/mts-pc-1-stealcclipper-compromise) | What did memory reveal about the suspected clipboard hijacker? |
+| [MTS-Web](https://sanclogic.com/webserver-compromise) | What traces remained in memory after files were deleted? |
+| [WeTransfer impersonation](https://sanclogic.com/wetransfer) | What connected the WeTransfer impersonation to the ZIP file? |
+| [SWEEP campaign](https://sanclogic.com/sweep) | How did the two stages of the phishing campaign fit together? |
 
-## **Tools**
+## `05` Tools
 
-<div>
-    <img src="https://img.shields.io/badge/-MDE-00A4EF?&style=for-the-badge&logo=Microsoft&logoColor=white" />
-    <img src="https://img.shields.io/badge/-Sentinel-0078D4?&style=for-the-badge&logo=Microsoft&logoColor=white" />
-    <img src="https://img.shields.io/badge/-Splunk-000000?&style=for-the-badge&logo=Splunk&logoColor=white" />
-    <img src="https://img.shields.io/badge/-KQL-0078D4?&style=for-the-badge&logoColor=white" />
-    <img src="https://img.shields.io/badge/-Sysmon-0078D4?&style=for-the-badge&logoColor=white" />
-    <img src="https://img.shields.io/badge/-Wireshark-1679A7?&style=for-the-badge&logo=Wireshark&logoColor=white" />
-    <img src="https://img.shields.io/badge/-Sliver_C2-000000?&style=for-the-badge&logoColor=white" />
-    <img src="https://img.shields.io/badge/-Azure-0078D4?&style=for-the-badge&logo=Microsoft%20Azure&logoColor=white" />
-    <img src="https://img.shields.io/badge/-Python-3776AB?&style=for-the-badge&logo=Python&logoColor=white" />
-</div>
+<img src="art/sentinel.png" height="27" alt="Sentinel"> <img src="art/defender.png" height="27" alt="Defender"> <img src="art/kql.png" height="27" alt="KQL"> <img src="art/splunk.png" height="27" alt="Splunk"> <img src="art/spl.png" height="27" alt="SPL"> <img src="art/elastic.png" height="27" alt="Elastic"> <img src="art/linux.png" height="27" alt="Linux"> <img src="art/git.png" height="27" alt="Git"> <img src="art/python.png" height="27" alt="Python">
+
+## `06` Training
+
+| Course | Focus |
+| --- | --- |
+| TCM Security SOC Level 1 | Email investigation, network traffic and endpoint security |
+| Antisyphon SOC Core Skills | Windows and Linux forensics, memory analysis and Active Directory |
 
 ---
 
-## **Training**
-
-| **Course** | **Focus** |
-|------------|-----------|
-| MYDFIR SOC Analyst (90-Day) | Splunk, investigation methodology, Sigma/YARA, incident response |
-| TCM Security SOC Level 1 | Phishing analysis, Wireshark, endpoint security |
-| Antisyphon SOC Core Skills | Windows/Linux forensics, memory forensics, AD analysis |
-
----
-
-<p align="center">
-  <b>FIND EVIL. BUILD DEFENSES.</b><br>
-  <i>Offense. Defense. Logic.</i>
-</p>
+**FIND EVIL. BUILD DEFENSES.**  
+Offense. Defense. Logic.
